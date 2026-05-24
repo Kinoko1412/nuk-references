@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>參考資料彙整｜2026 永續提案競賽</title>
+  <style>
+    :root {
+      --bg:        #0f1117;
+      --surface:   #1a1d27;
+      --border:    #2a2d3e;
+      --text:      #e8eaf0;
+      --muted:     #7c7f9a;
+      --c1:        #4f8ef7;
+      --c2:        #34c98d;
+      --c3:        #f5a623;
+      --c4:        #e05c8c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      min-height: 100vh;
+      padding-bottom: 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #141827 0%, #1e2540 60%, #0f1117 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 24px 40px;
+      text-align: center;
+    }
+    header .badge {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--c1);
+      border: 1px solid var(--c1);
+      border-radius: 100px;
+      padding: 3px 14px;
+      margin-bottom: 18px;
+      opacity: .85;
+    }
+    header h1 {
+      font-size: clamp(1.6rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: .5px;
+      margin-bottom: 10px;
+    }
+    header h1 span { color: var(--c1); }
+    header p { color: var(--muted); font-size: .95rem; letter-spacing: .5px; }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 20px 0;
+      display: grid;
+      gap: 40px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .section-header .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+    .section-header h2 { font-size: 1.1rem; font-weight: 600; letter-spacing: .5px; }
+    .section-header .count {
+      margin-left: auto;
+      font-size: .78rem;
+      color: var(--muted);
+      background: var(--border);
+      border-radius: 100px;
+      padding: 2px 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      border-radius: 12px 12px 0 0;
+      opacity: 0;
+      transition: opacity .18s ease;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(0,0,0,.4); }
+    .card:hover::before { opacity: 1; }
+    .card .title { font-size: .93rem; font-weight: 600; line-height: 1.4; }
+    .card .url { font-size: .76rem; color: var(--muted); word-break: break-all; }
+    .card .arrow {
+      position: absolute;
+      bottom: 14px; right: 16px;
+      font-size: 1rem;
+      opacity: 0;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .card:hover .arrow { opacity: 1; transform: translate(2px, -2px); }
+
+    .cat-1 .card:hover { border-color: var(--c1); }
+    .cat-1 .card::before { background: var(--c1); }
+    .cat-1 .dot { background: var(--c1); }
+    .cat-1 .section-header h2 { color: var(--c1); }
+
+    .cat-2 .card:hover { border-color: var(--c2); }
+    .cat-2 .card::before { background: var(--c2); }
+    .cat-2 .dot { background: var(--c2); }
+    .cat-2 .section-header h2 { color: var(--c2); }
+
+    .cat-3 .card:hover { border-color: var(--c3); }
+    .cat-3 .card::before { background: var(--c3); }
+    .cat-3 .dot { background: var(--c3); }
+    .cat-3 .section-header h2 { color: var(--c3); }
+
+    .cat-4 .card:hover { border-color: var(--c4); }
+    .cat-4 .card::before { background: var(--c4); }
+    .cat-4 .dot { background: var(--c4); }
+    .cat-4 .section-header h2 { color: var(--c4); }
+
+    footer { text-align: center; padding: 40px 20px 0; color: var(--muted); font-size: .8rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Reference Hub</div>
+  <h1>2026 永續提案競賽<span>｜</span>參考資料彙整</h1>
+  <p>簡報最終頁 · 所有引用來源一覽</p>
+</header>
+
+<main>
+
+  <!-- ① 競賽規範 -->
+  <div class="section cat-1">
+    <div class="section-header">
+      <div class="dot"></div>
+      <h2>競賽規範與校園計畫</h2>
+      <span class="count">6 項</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://ifschool.nuk.edu.tw/p/405-1033-95612,c953.php?Lang=zh-tw" target="_blank" rel="noopener">
+        <div class="title">【競賽】2026 永續提案電梯簡報競賽</div>
+        <div class="url">ifschool.nuk.edu.tw</div>
+        <div class="url">國立高雄大學創新學院</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://ep.nuk.edu.tw/activity/index/386bcc5a-057e-11f1-b82d-95e6a5d30b89" target="_blank" rel="noopener">
+        <div class="title">【創新學院】2026 三分鐘永續提案電梯簡報競賽</div>
+        <div class="url">ep.nuk.edu.tw</div>
+        <div class="url">高大學生學習歷程檔案平台</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://cgs.nkust.edu.tw/p/406-1005-100210,r11.php?Lang=zh-tw" target="_blank" rel="noopener">
+        <div class="title">【競賽公告】2026 國立高雄科技大學 SDGs 永續發展議題簡報競賽比賽辦法</div>
+        <div class="url">cgs.nkust.edu.tw</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://sprout.nuk.edu.tw/p/426-1008-27.php?Lang=zh-tw" target="_blank" rel="noopener">
+        <div class="title">USR 深耕在地 — NUK§NEXT 高雄大學深耕計畫</div>
+        <div class="url">sprout.nuk.edu.tw</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://wp.kmu.edu.tw/hssusr/%E9%97%9C%E6%96%BCusr%E8%A8%88%E7%95%AB/" target="_blank" rel="noopener">
+        <div class="title">關於 USR 計畫</div>
+        <div class="url">wp.kmu.edu.tw</div>
+        <div class="url">高雄醫學大學</div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ② AI 技術 -->
+  <div class="section cat-2">
+    <div class="section-header">
+      <div class="dot"></div>
+      <h2>AI 技術與幻覺防治策略</h2>
+      <span class="count">11 項</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://capestart.com/technology-blog/ai-hallucination-prevention/" target="_blank" rel="noopener">
+        <div class="title">Preventing AI Hallucinations: Strategies for Reliable Generative AI</div>
+        <div class="url">capestart.com</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.tredence.com/blog/graphrag-knowledge-graphs-hallucination-free-genai" target="_blank" rel="noopener">
+        <div class="title">GraphRAG Explained: How Knowledge Graphs Enable Hallucination-Free GenAI</div>
+        <div class="url">tredence.com</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://arxiv.org/html/2510.12323v1" target="_blank" rel="noopener">
+        <div class="title">RAG-Anything: All-in-One RAG Framework</div>
+        <div class="url">arxiv.org</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://botpress.com/tw/blog/build-rag-chatbot" target="_blank" rel="noopener">
+        <div class="title">2026 年 RAG 聊天機器人建置指南</div>
+        <div class="url">botpress.com</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=zh-TW" target="_blank" rel="noopener">
+        <div class="title">什麼是檢索增強生成 (RAG) 技術？</div>
+        <div class="url">cloud.google.com</div>
+        <div class="url">Google Cloud</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://aws.amazon.com/tw/what-is/retrieval-augmented-generation/" target="_blank" rel="noopener">
+        <div class="title">什麼是 RAG？— 檢索增強生成 AI 說明</div>
+        <div class="url">aws.amazon.com</div>
+        <div class="url">AWS</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.everpuredata.com/tw/knowledge/what-is-retrieval-augmented-generation.html" target="_blank" rel="noopener">
+        <div class="title">什麼是擷取增強世代（RAG）？</div>
+        <div class="url">everpuredata.com</div>
+        <div class="url">Everpure</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.systexdc.com/2025/11/12/rag-technology/" target="_blank" rel="noopener">
+        <div class="title">RAG 是什麼？AI 關鍵 RAG 技術及 RAG 應用原理說明</div>
+        <div class="url">systexdc.com</div>
+        <div class="url">DC Sales Portal</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.ibm.com/think/architectures/patterns/genai-rag" target="_blank" rel="noopener">
+        <div class="title">Retrieval Augmented Generation (RAG) — Architecture Patterns</div>
+        <div class="url">ibm.com</div>
+        <div class="url">IBM</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.eyeweb.com.tw/index.php?route=product/product&product_id=4477" target="_blank" rel="noopener">
+        <div class="title">HeyGen 平台介紹 #AI 數字人</div>
+        <div class="url">eyeweb.com.tw</div>
+        <div class="url">網路行銷專家翼帆老師</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://dev.to/akari_iku/rag-architecture-design-theory-and-conceptual-organization-in-the-age-of-ai-agents-7-patterns-5ep6" target="_blank" rel="noopener">
+        <div class="title">RAG Architecture Design Theory: 7 Patterns</div>
+        <div class="url">dev.to</div>
+        <div class="url">DEV Community</div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ③ 眷村文化 -->
+  <div class="section cat-3">
+    <div class="section-header">
+      <div class="dot"></div>
+      <h2>眷村文化保存與案例分析</h2>
+      <span class="count">8 項</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://www.mdpi.com/2071-1050/17/20/9192" target="_blank" rel="noopener">
+        <div class="title">Artificial Intelligence for Sustainable Cultural Heritage: Practical Guidelines</div>
+        <div class="url">mdpi.com</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://city.gvm.com.tw/article/79460" target="_blank" rel="noopener">
+        <div class="title">光陰的故事！凋零眷村蛻變民宿，以住代護重現舊時代記憶</div>
+        <div class="url">city.gvm.com.tw</div>
+        <div class="url">遠見雜誌</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.cmkataiwan.org/article/detail/2503211466951" target="_blank" rel="noopener">
+        <div class="title">特別企畫｜眷總周年重遊左營眷村</div>
+        <div class="url">cmkataiwan.org</div>
+        <div class="url">中華眷村文化發展總會</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.chinatimes.com/newspapers/20251123000478-260107" target="_blank" rel="noopener">
+        <div class="title">高雄眷村活化變調 以住代護爭議多</div>
+        <div class="url">chinatimes.com</div>
+        <div class="url">中時新聞網</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://ourisland.pts.org.tw/content/2764" target="_blank" rel="noopener">
+        <div class="title">老眷村的新移民｜「以住代護」讓眷村重生</div>
+        <div class="url">ourisland.pts.org.tw</div>
+        <div class="url">我們的島</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://smiletaiwan.cw.com.tw/article/7298" target="_blank" rel="noopener">
+        <div class="title">高雄眷村變身文創聚落</div>
+        <div class="url">smiletaiwan.cw.com.tw</div>
+        <div class="url">微笑台灣</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://whuy123.pixnet.net/blog/posts/8223991033" target="_blank" rel="noopener">
+        <div class="title">【高雄左營景點】建業新村。海軍眷村建築群</div>
+        <div class="url">whuy123.pixnet.net</div>
+        <div class="url">Y Hua 旅遊攝影</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://visualcompublications.es/SAUC/article/download/5739/4142" target="_blank" rel="noopener">
+        <div class="title">Methodology for Heritage Digitisation</div>
+        <div class="url">visualcompublications.es</div>
+        <div class="url">VisualCOM</div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ④ 電梯簡報 -->
+  <div class="section cat-4">
+    <div class="section-header">
+      <div class="dot"></div>
+      <h2>電梯簡報與設計技巧</h2>
+      <span class="count">9 項</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="https://lifeology.io/blog/2020/08/20/3-minute-thesis-a-phd-elevator-pitch/" target="_blank" rel="noopener">
+        <div class="title">3 Minute Thesis: A PhD Elevator Pitch</div>
+        <div class="url">lifeology.io</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://hahow.in/contents/articles/60f92287030fbf0007a0b247" target="_blank" rel="noopener">
+        <div class="title">頂尖業務必備的電梯簡報 Elevator Pitch</div>
+        <div class="url">hahow.in</div>
+        <div class="url">Hahow</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://learning.xms.tw/media/1378" target="_blank" rel="noopener">
+        <div class="title">決戰 90 秒，掌握電梯簡報致勝關鍵！</div>
+        <div class="url">learning.xms.tw</div>
+        <div class="url">台灣數位訓練課程</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.startupterrace.com/post/elevator-pitch-guide" target="_blank" rel="noopener">
+        <div class="title">電梯短講 (Elevator Pitch) 開場白與架構安排</div>
+        <div class="url">startupterrace.com</div>
+        <div class="url">Startup Terrace</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.vista.tw/blog/elevator-pitch-tips" target="_blank" rel="noopener">
+        <div class="title">預先做好準備，讓您的電梯簡報更迷人</div>
+        <div class="url">vista.tw</div>
+        <div class="url">Vista Cheng</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.startupterrace.com/post/%E5%8E%9F%E4%BE%86-exit-%E4%B9%9F%E6%98%AF%E5%89%B5%E6%A5%AD%E7%AD%96%E7%95%A5%EF%BC%9F%E4%B8%89%E5%88%86%E9%90%98%E7%9C%9F%E7%9A%84%E8%83%BD%E8%AA%AA%E6%9C%8D%E6%8A%95%E8%B3%87%E4%BA%BA%EF%BC%9F%E4%B8%80%E5%A0%82%E7%B4%90%E7%B4%84%E8%AA%B2%E7%A8%8B%EF%BC%8C%E6%94%B9%E8%AE%8A%E4%BA%86%E6%96%B0%E5%89%B5%E7%9A%84pitch%E8%A6%96%E8%A7%92" target="_blank" rel="noopener">
+        <div class="title">原來 Exit 也是創業策略？三分鐘說服投資人</div>
+        <div class="url">startupterrace.com</div>
+        <div class="url">Startup Terrace</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.nextgenslide.com/blog/presentation-design-rules/" target="_blank" rel="noopener">
+        <div class="title">簡報設計的 5 大黃金法則</div>
+        <div class="url">nextgenslide.com</div>
+        <div class="url">NextGen Slide</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://www.bfa.com.tw/blog/elevator-pitch-preparation" target="_blank" rel="noopener">
+        <div class="title">如何準備一份屬於自己的電梯簡報</div>
+        <div class="url">bfa.com.tw</div>
+        <div class="url">BFA 簡報</div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="card" href="https://benjaminball.com/blog/good-body-language-best-visual-aid-talks/" target="_blank" rel="noopener">
+        <div class="title">7 Expert Tips For Good Body Language In Presentations</div>
+        <div class="url">benjaminball.com</div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>2026 永續提案競賽 · 參考資料彙整 · 共 34 項來源</p>
+</footer>
+
+</body>
+</html>
